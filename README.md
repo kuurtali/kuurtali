@@ -137,7 +137,7 @@ evidence of production readiness.
 
 <!-- QUOTE:START -->
 <p align="center">
-  <em>"Fortune favors the bold."<br>— <b>Julius Caesar</b></em>
+  <em>"There, where I have passed, the grass will never grow again."<br>— <b>Attila the Hun</b></em>
 </p>
 <!-- QUOTE:END -->
 
